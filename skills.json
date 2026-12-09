@@ -14,9 +14,9 @@
     },
     {
       "name": "PROGRAMMING",
-      "totalXP": 44113,
+      "totalXP": 44163,
       "level": 13,
-      "xpInto": 2085,
+      "xpInto": 2135,
       "xpNeeded": 10118,
       "pct": 21,
       "icon": "💻",
@@ -62,11 +62,11 @@
     },
     {
       "name": "SCHOOL",
-      "totalXP": 27350,
+      "totalXP": 27750,
       "level": 11,
-      "xpInto": 1572,
+      "xpInto": 1972,
       "xpNeeded": 7490,
-      "pct": 21,
+      "pct": 26,
       "icon": "🎓",
       "accent": "#60a5fa",
       "barStart": "#0d47a1",
@@ -74,6 +74,6 @@
     }
   ],
   "streak": 0,
-  "tasksToday": 4,
-  "updated": 1796780474
+  "tasksToday": 5,
+  "updated": 1796823512
 }
