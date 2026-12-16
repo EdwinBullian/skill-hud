@@ -2,11 +2,11 @@
   "skills": [
     {
       "name": "FINANCE",
-      "totalXP": 6300,
+      "totalXP": 6375,
       "level": 6,
-      "xpInto": 2107,
+      "xpInto": 2182,
       "xpNeeded": 2515,
-      "pct": 84,
+      "pct": 87,
       "icon": "💰",
       "accent": "#ffd700",
       "barStart": "#b8860b",
@@ -26,11 +26,11 @@
     },
     {
       "name": "FITNESS",
-      "totalXP": 3650,
+      "totalXP": 3712,
       "level": 5,
-      "xpInto": 1268,
+      "xpInto": 1330,
       "xpNeeded": 1811,
-      "pct": 70,
+      "pct": 73,
       "icon": "💪",
       "accent": "#ff6b4a",
       "barStart": "#c62828",
@@ -62,11 +62,11 @@
     },
     {
       "name": "SCHOOL",
-      "totalXP": 28853,
+      "totalXP": 29903,
       "level": 11,
-      "xpInto": 3075,
+      "xpInto": 4125,
       "xpNeeded": 7490,
-      "pct": 41,
+      "pct": 55,
       "icon": "🎓",
       "accent": "#60a5fa",
       "barStart": "#0d47a1",
@@ -74,6 +74,6 @@
     }
   ],
   "streak": 0,
-  "tasksToday": 6,
-  "updated": 1797432110
+  "tasksToday": 12,
+  "updated": 1797459688
 }
