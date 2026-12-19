@@ -26,11 +26,11 @@
     },
     {
       "name": "FITNESS",
-      "totalXP": 3712,
+      "totalXP": 3836,
       "level": 5,
-      "xpInto": 1330,
+      "xpInto": 1454,
       "xpNeeded": 1811,
-      "pct": 73,
+      "pct": 80,
       "icon": "💪",
       "accent": "#ff6b4a",
       "barStart": "#c62828",
@@ -62,18 +62,18 @@
     },
     {
       "name": "SCHOOL",
-      "totalXP": 29903,
+      "totalXP": 31803,
       "level": 11,
-      "xpInto": 4125,
+      "xpInto": 6025,
       "xpNeeded": 7490,
-      "pct": 55,
+      "pct": 80,
       "icon": "🎓",
       "accent": "#60a5fa",
       "barStart": "#0d47a1",
       "barEnd": "#64b5f6"
     }
   ],
-  "streak": 1,
+  "streak": 0,
   "tasksToday": 1,
-  "updated": 1797691076
+  "updated": 1797706117
 }
