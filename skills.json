@@ -2,11 +2,11 @@
   "skills": [
     {
       "name": "FINANCE",
-      "totalXP": 6375,
+      "totalXP": 6400,
       "level": 6,
-      "xpInto": 2182,
+      "xpInto": 2207,
       "xpNeeded": 2515,
-      "pct": 87,
+      "pct": 88,
       "icon": "💰",
       "accent": "#ffd700",
       "barStart": "#b8860b",
@@ -75,5 +75,5 @@
   ],
   "streak": 0,
   "tasksToday": 0,
-  "updated": 1797807505
+  "updated": 1797817916
 }
