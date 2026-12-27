@@ -62,11 +62,11 @@
     },
     {
       "name": "SCHOOL",
-      "totalXP": 31803,
+      "totalXP": 31853,
       "level": 11,
-      "xpInto": 6025,
+      "xpInto": 6075,
       "xpNeeded": 7490,
-      "pct": 80,
+      "pct": 81,
       "icon": "🎓",
       "accent": "#60a5fa",
       "barStart": "#0d47a1",
@@ -75,5 +75,5 @@
   ],
   "streak": 0,
   "tasksToday": 5,
-  "updated": 1798361065
+  "updated": 1798386046
 }
