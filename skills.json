@@ -14,11 +14,11 @@
     },
     {
       "name": "PROGRAMMING",
-      "totalXP": 45405,
+      "totalXP": 45555,
       "level": 13,
-      "xpInto": 3377,
+      "xpInto": 3527,
       "xpNeeded": 10118,
-      "pct": 33,
+      "pct": 35,
       "icon": "💻",
       "accent": "#4ade80",
       "barStart": "#00600f",
@@ -74,6 +74,6 @@
     }
   ],
   "streak": 0,
-  "tasksToday": 4,
-  "updated": 1798430485
+  "tasksToday": 3,
+  "updated": 1798462723
 }
