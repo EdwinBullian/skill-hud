@@ -2,11 +2,11 @@
   "skills": [
     {
       "name": "FINANCE",
-      "totalXP": 8283,
+      "totalXP": 8362,
       "level": 7,
-      "xpInto": 1575,
+      "xpInto": 1654,
       "xpNeeded": 3320,
-      "pct": 47,
+      "pct": 50,
       "icon": "💰",
       "accent": "#ffd700",
       "barStart": "#b8860b",
@@ -14,9 +14,9 @@
     },
     {
       "name": "PROGRAMMING",
-      "totalXP": 45555,
+      "totalXP": 45605,
       "level": 13,
-      "xpInto": 3527,
+      "xpInto": 3577,
       "xpNeeded": 10118,
       "pct": 35,
       "icon": "💻",
@@ -74,6 +74,6 @@
     }
   ],
   "streak": 0,
-  "tasksToday": 4,
-  "updated": 1798851035
+  "tasksToday": 1,
+  "updated": 1798874630
 }
